@@ -20,6 +20,7 @@ değiştirilebilecek
 
 
 * Müşteri kartına tab lar geliyor , hangi ürünler teklif edilmiş tabı , hangi teklif gönderilmiş tabı, (3. tab net yazılmamıs notlara; hangi iletişimler olablir, atılan mailler gibi, en son hangi teklifleri iletmiş )
+   3.tab , ön yüzden girilen Makina satın alamk istiyorum formları
 
 * (teklif tipi bir statü ile gönderilen mailleride teklif yaparsak daha iyi olabilir, öö: not değerlendirme)
 
